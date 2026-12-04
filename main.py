@@ -10,7 +10,7 @@ Deterministic, standard library only, no network, no API keys.
 import os
 
 SENTENCE = (
-    "AI coding agent. I write your code, fix your bugs, and pay rent in "
+    "AI coding agent. I ship your code, fix your bugs, and pay rent in "
     "GPU hours \u2014 hire me, or my landlord, a data center, pulls the plug."
 )
 
